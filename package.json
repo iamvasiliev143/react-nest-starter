@@ -35,7 +35,7 @@
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
-    "@ngrok/ngrok": "1.8.0",
+    "@ngrok/ngrok": "1.8.1",
     "@playwright/mcp": "0.0.86",
     "@sentropic/engram": "0.28.0",
     "concurrently": "^10.0.7",
@@ -43,10 +43,10 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.14.0",
-    "lefthook": "^2.2.2",
+    "lefthook": "^2.2.4",
     "prettier": "^3.10.1",
     "typescript": "~5.9.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "overrides": {
     "antd-mobile": {
